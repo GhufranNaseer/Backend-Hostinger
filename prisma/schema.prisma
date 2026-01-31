@@ -37,7 +37,7 @@ model User {
 model Department {
   id        String   @id @default(uuid())
   name      String   @unique
-  roles     Role[]
+  roles     Role[]  @default([])
   users     User[]
   assignments Assignment[]
   
